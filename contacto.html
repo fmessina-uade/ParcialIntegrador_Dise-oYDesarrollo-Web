@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha Personal - Contacto</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="contact">
+    <header>
+        <h1>FICHA PERSONAL</h1>
+        <div class="header-right">
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="nav-link nav-home">Inicio</a></li>
+                    <li><a href="contacto.html" class="nav-link nav-contact">Contacto</a></li>
+                </ul>
+            </nav>
+            <button id="darkModeToggle">
+                <img src="assets/noche.png" alt="Modo Oscuro">
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <h2 class="nombre">Facundo Ariel Messina</h2>
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="name">Nombre y apellido:</label>
+                <input type="text" id="name" name="name">
+                <p class="error-message"></p>
+            </div>
+            <div class="form-group">
+                <label for="age">Edad:</label>
+                <input type="number" id="age" name="age">
+                <p class="error-message"></p>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <p class="error-message"></p>
+            </div>
+            <div class="form-group">
+                <label for="message">Comentario:</label>
+                <textarea id="message" name="message"></textarea>
+                <p class="error-message"></p>
+            </div>
+            <div class="form-buttons">
+                <button type="submit" class="btn-submit">Enviar</button>
+                <button type="reset" class="btn-reset">Borrar</button>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <img src="assets/Looo_UADE.png" alt="Logo UADE" class="footer-logo">
+        <p>&copy; 2024 - Todos los derechos reservados.</p>
+        <a href="https://github.com/fmessina-uade" target="_blank" class="repo-button">
+            <img src="assets/25231.png" alt="Logo Github">
+        </a>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
